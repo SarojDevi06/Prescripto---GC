@@ -1,0 +1,36 @@
+{
+  "name": "prescripto",
+  "version": "1.0.0",
+  "description": "Prescripto - Advanced Doctor Appointment Booking System",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "npm run build && node backend/server.js",
+    "start": "node backend/server.js",
+    "build": "npm --prefix frontend run build",
+    "lint": "npm --prefix frontend run lint",
+    "server": "node backend/server.js",
+    "backend": "node backend/server.js",
+    "frontend": "npm --prefix frontend run dev",
+    "seed:admin": "npm --prefix backend run seed:admin",
+    "seed:data": "npm --prefix backend run seed:data",
+    "test": "npm --prefix backend test",
+    "check:full": "npm --prefix backend run check:full"
+  },
+  "dependencies": {
+    "@google/genai": "^3.6.0",
+    "leaflet": "^1.9.4",
+    "mongodb-memory-server": "^11.3.0"
+  },
+  "config": {
+    "mongodbMemoryServer": {
+      "version": "8.2.6",
+      "downloadDir": "./backend/.mongodb-bin",
+      "preferGlobalPath": "false"
+    }
+  }
+}

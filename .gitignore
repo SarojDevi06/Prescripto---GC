@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+
+# Environment files and credentials (never commit secrets)
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+
+# Production build outputs
+dist/
+dist-ssr/
+build/
+
+# User uploads & runtime temp files
+uploads/
+backend/uploads/
+.mongodb-data/
+backend/.mongodb-data/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Backup & duplicate folders
+* - Copy/
+* - Copy
+*.bak
+*.backup
